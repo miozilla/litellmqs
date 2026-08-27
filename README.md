@@ -9,7 +9,6 @@ litellmqs : | LiteLLM Quickstart Demo | LiteLLM, Hugging Face, QWEN Model, OpenA
 
 ## LiteLLM Quickstart Demo 
 
-![demo_gif](https://docs.litellm.ai/assets/images/ui_quickstart_flow-7d6f51cb95c98461a37455ae257208f0.gif)
 
 ![litellmqs001.png](./media/litellmqs001.png)
 
@@ -50,3 +49,5 @@ litellmqs : | LiteLLM Quickstart Demo | LiteLLM, Hugging Face, QWEN Model, OpenA
 ![litellmqs019.png](./media/litellmqs019.png)
 
 ![litellmqs020.png](./media/litellmqs020.png)
+
+![demo_gif](https://docs.litellm.ai/assets/images/ui_quickstart_flow-7d6f51cb95c98461a37455ae257208f0.gif)
